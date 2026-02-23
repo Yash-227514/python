@@ -1,0 +1,5 @@
+name = input("enter your first name:")
+print(name)
+print(len(name))
+print(name.count("a"))
+print(name.replace('a','t'))
